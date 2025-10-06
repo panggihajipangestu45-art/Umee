@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Undangan Pernikahan — Isah & Jeni</title>
+  <meta name="description" content="Undangan pernikahan Isah & Jeni — 26 November 2025" />
+  <style>
+    :root{
+      --bg:#faf7f3;
+      --accent:#a67c52;
+      --muted:#666;
+      --card:#ffffff;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial; background:linear-gradient(180deg,#fffaf7,#f7f2ee);}
+    .center{display:flex;align-items:center;justify-content:center}
+    /* cover */
+    #cover{
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:24px;
+      background-image: linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.25)), url(''); /* taruh URL gambar di sini */
+      background-size:cover;
+      background-position:center;
+      color:#fff;
+    }
+    .overlay-card{
+      backdrop-filter: blur(4px);
+      background: rgba(0,0,0,0.22);
+      padding:32px;
+      border-radius:14px;
+      max-width:760px;
+      width:100%;
+    }
+    h1{margin:0;font-size:2.25rem;letter-spacing:0.02em}
+    p.lead{margin:12px 0 20px;font-size:1rem;opacity:0.95}
+    .btn{
+      display:inline-block;
+      padding:12px 20px;
+      border-radius:10px;
+      background:var(--accent);
+      color:#fff;
+      text-decoration:none;
+      font-weight:600;
+      cursor:pointer;
+      border:none;
+    }
+    /* main */
+    #main{
+      max-width:1000px;
+      margin:32px auto;
+      padding:20px;
+    }
+    .card{
+      background:var(--card);
+      border-radius:12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+      padding:20px;
+      margin-bottom:18px;
+    }
+    .grid{display:grid;gap:16px}
+    @media(min-width:800px){ .grid.two{grid-template-columns:1fr 1fr} }
+    .meta{color:var(--muted);font-size:0.95rem}
+    .countdown{display:flex;gap:10px;justify-content:center;margin:10px 0}
+    .countdown .seg{background:#111;color:#fff;padding:8px 12px;border-radius:8px;min-width:60px;text-align:center}
+    form label{display:block;margin:8px 0 6px;font-weight:600}
+    input[type="text"],input[type="email"],textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6}
+    .rsvp-row{display:flex;gap:8px}
+    .small{font-size:0.9rem;color:var(--muted)}
+    footer{text-align:center;color:var(--muted);margin:20px 0}
+  </style>
+</head>
+<body>
+
+  <!-- Audio (ganti src dengan file mp3 Anda). TIDAK autoplay untuk mematuhi kebijakan browser.
+       Kita akan memainkannya ketika pengguna menekan tombol "Buka Undangan". -->
+  <audio id="bgm" loop preload="auto">
+    <source src="https://res.cloudinary.com/dtyomwyex/video/upload/v1759662846/musik_aafrjx.mp3" type="audio/mpeg">
+    Browser Anda tidak mendukung audio.
+  </audio>
